@@ -16,7 +16,7 @@ No, it doesn't understand your relationships. No, it won't save you from awkward
 - **Gemini Support:** An optional alternative AI client, because having a backup brain never hurts.
 - **Helper Scripts:** Tools for testing API clients and finding mouse coordinates. Very exciting stuff.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **PyAutoGUI** – Controls your mouse and keyboard. Your computer's new unpaid intern.
 - **Pyperclip** – Handles clipboard operations. The professional copy-paste department.
@@ -118,7 +118,7 @@ Important locations include:
 
 **Pro tip:** Don't randomly change coordinates unless you enjoy watching your mouse click absolutely everything except what you intended.
 
-## ▶️ Running the Project
+## Running the Project
 
 Ready to let artificial intelligence handle your social responsibilities?
 
